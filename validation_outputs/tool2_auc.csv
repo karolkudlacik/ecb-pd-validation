@@ -1,0 +1,2 @@
+AUC_init,s2_init,AUC_curr,s2_curr,S,p_value,aggregation,multi_period,curr_periods,init_start,init_end,init_N,init_periods,AUC_init_pooled_grade,AUC_curr_pooled_grade
+0.8857811043129291,8.900562403628915e-05,0.7959938987244787,7.520660942870476e-05,10.353482423910778,2.0176753942657403e-25,Annex 3.1 r-tilde merge (both sides),True,2007-2009 (3 one-year periods),1991,2006,22407,16,0.8842460600530664,0.7997719675750021

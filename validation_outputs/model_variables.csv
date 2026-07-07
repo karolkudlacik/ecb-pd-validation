@@ -1,0 +1,17 @@
+code,name,category
+g4_61_LF,Loans to Customer Deposits,Liquidity and Funding
+g4_124_LF,Market Funding minus liquid assets to Total assets,Liquidity and Funding
+g4_68_LF,Liquid Assets to Total Deposits and Borrowing,Liquidity and Funding
+g2_38_CL,Tier 1 Regulatory Capital Ratio,Capital and Leverage
+g1_15_AQ,Loan Loss Reserve to Non Performing Assets,Asset Quality
+g2_39_CL,Total Regulatory Capital Ratio,Capital and Leverage
+g4_58_LF,Customer Deposits to Total Funding excl Derivatives,Liquidity and Funding
+g1_25_AQ,Texas Ratio,Asset Quality
+g4_66_LF,Market Funding to Total Funding,Liquidity and Funding
+g5_86_PE,Operating Profit to Risk Weighted Assets,Profitability and Earnings
+g4_59_LF,Interbank Assets to Interbank Liabilities,Liquidity and Funding
+g5_75_PE,ROAA Return on Average Total Assets,Profitability and Earnings
+g5_99_PE,ROAE Return on Average Common Equity,Profitability and Earnings
+g5_125_PE,Int Inc to Avg Earnings assets to Int Exp to Avg int bearing liabilities,Profitability and Earnings
+g4_60_LF,Interest Expense to Average Interest bearing Liabilities,Liquidity and Funding
+g1_6_AQ,Loans and securities impairment charges to Pre Impairment Operating Profit,Asset Quality

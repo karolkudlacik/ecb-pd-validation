@@ -1,0 +1,4 @@
+area,tool,ECB_ref,key_result,p_value,verdict
+Predictive ability,Jeffreys test,2.5.3.1,applied PD 0.86% vs realised DR 7.53%,"~0, all 11 tests (aggregate log10 p = -369.4)",Severe deficiency
+Discriminatory power,AUC current vs development (Annex 3.1 merge),2.5.4.1 + Annex 3.1,AUC 0.886 -> 0.796 (S = 10.35),2.0e-25,"Adequate, deterioration documented"
+Stability,Herfindahl concentration (per-year + pooled),2.5.5.3,per-year HI 0.0012-0.0016; pooled 0.0002,~1.3e-05 (all periods),Adequate (rejections immaterial)
