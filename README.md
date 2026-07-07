@@ -4,7 +4,7 @@
 
 Academic replication of the ECB supplementary validation toolkit for IRB Pillar I PD models, applied to a WoE / logistic scorecard that predicts bank defaults from 16 financial ratios. The scorecard is estimated on the 1991–2006 development window and validated out-of-time on the 2007–2009 crisis window. **Not a regulatory submission**: single-author project; validation independence is simulated by strict separation of development and validation code.
 
-Methodology: ECB Banking Supervision, *Instructions for reporting the validation results of internal models — IRB Pillar I models for credit risk*, February 2019 ("the Instructions"), adapted per [`pd_validation_framework_ecb.md`](https://www.google.com/search?q=./pd_validation_framework_ecb.md). Every departure from the Instructions is catalogued in the report's ([Markdown](https://www.google.com/search?q=./pd_validation_report_ecb.md) | [PDF](https://www.google.com/search?q=./pd_validation_report_ecb.pdf)) Deviations Register (9 items).
+Methodology: ECB Banking Supervision, *Instructions for reporting the validation results of internal models — IRB Pillar I models for credit risk*, February 2019 ("the Instructions"), adapted per [`pd_validation_framework_ecb.md`](pd_validation_framework_ecb.md). Every departure from the Instructions is catalogued in the report's ([Markdown](https://www.google.com/search?q=./pd_validation_report_ecb.md) | [PDF](https://www.google.com/search?q=./pd_validation_report_ecb.pdf)) Deviations Register (9 items).
 
 ## Repository Contents
 
